@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ee23c809-a28c-4fa3-bf5b-096ce3183b5c">
+  <producedTypes>
+    <objectType typeId="68df68e4-2892-4c2a-8eb2-e9f959ed84a5" valueTypeId="de57a95c-0a72-4d3f-8250-cf69e3534f61"/>
+    <managerType typeId="bc64b4db-64ad-4858-925e-03d6ecbb568b" valueTypeId="fd0696aa-58da-48cc-acbc-8149a4b7f4e8"/>
+  </producedTypes>
+  <name>ВКМ_РасходЗапланированныхОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расход запланированных отпусков</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВКМ_РасходЗапланированныхОтпусков.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Расход запланированных отпусков</value>
+  </extendedPresentation>
+  <templates uuid="005c38ac-01c3-43d7-a9c9-7d584d68578f">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
